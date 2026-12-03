@@ -7,7 +7,7 @@ ARG NODE_VERSION=26.14.0
 # renovate: datasource=github-releases packageName=helm/helm
 ARG HELM_VERSION=v4.3.2
 # renovate: datasource=github-releases packageName=hashicorp/terraform
-ARG TERRAFORM_VERSION=v1.17.2
+ARG TERRAFORM_VERSION=v1.17.3
 # renovate: datasource=github-releases packageName=terraform-linters/tflint
 ARG TFLINT_VERSION=v0.66.0
 # renovate: datasource=github-releases packageName=yannh/kubeconform
