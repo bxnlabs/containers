@@ -19,7 +19,7 @@ ARG YQ_VERSION=v4.54.3
 # renovate: datasource=github-releases packageName=rhysd/actionlint
 ARG ACTIONLINT_VERSION=v1.7.12
 # renovate: datasource=github-releases packageName=koalaman/shellcheck
-ARG SHELLCHECK_VERSION=v0.11.0
+ARG SHELLCHECK_VERSION=v0.12.0
 
 ARG TARGETARCH
 
