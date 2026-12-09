@@ -3,7 +3,7 @@
 FROM ghcr.io/actions/actions-runner:2.338.2@sha256:6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300 AS actions-runner
 
 # renovate: datasource=node-version versioning=node
-ARG NODE_VERSION=26.14.0
+ARG NODE_VERSION=26.15.0
 # renovate: datasource=github-releases packageName=helm/helm
 ARG HELM_VERSION=v4.3.3
 # renovate: datasource=github-releases packageName=hashicorp/terraform
