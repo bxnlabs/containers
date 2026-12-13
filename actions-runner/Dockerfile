@@ -15,7 +15,7 @@ ARG KUBECONFORM_VERSION=v0.8.0
 # renovate: datasource=github-releases packageName=google/go-containerregistry
 ARG CRANE_VERSION=v0.22.1
 # renovate: datasource=github-releases packageName=mikefarah/yq
-ARG YQ_VERSION=v4.54.3
+ARG YQ_VERSION=v4.55.1
 # renovate: datasource=github-releases packageName=rhysd/actionlint
 ARG ACTIONLINT_VERSION=v1.7.12
 # renovate: datasource=github-releases packageName=koalaman/shellcheck
